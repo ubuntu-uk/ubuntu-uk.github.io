@@ -9,7 +9,7 @@ params:
   github: ubuntu-uk
   launchpad: ubuntu-uk
   mastodon: &mastodonUrl
-    https://floss.social/@ubu
+    https://techdog.online/@ubu
   source_repo: https://github.com/ubuntu-uk/ubuntu-uk.github.io
 defaultContentLanguage: en
 languages:
